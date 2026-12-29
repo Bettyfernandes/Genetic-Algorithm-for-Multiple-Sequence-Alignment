@@ -1,4 +1,4 @@
-#-------------------------------------- Genetic Algorithm for Multiple Sequence Alignment (MSA) -------------------------------
+#------------------ Genetic Algorithm for Multiple Sequence Alignment (MSA) -----------
 
 ## Overview
 
